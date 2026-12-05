@@ -1,0 +1,82 @@
+[
+ {
+  "id": "capa-contorno",
+  "name": "Contorno editorial",
+  "description": "Palavra-chave vazada e título sólido.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Contorno editorial à capa do estilo escolhido: Palavra-chave vazada e título sólido. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-profundidade",
+  "name": "Texto atrás do personagem",
+  "description": "Camada tipográfica entre cenário e silhueta.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Texto atrás do personagem à capa do estilo escolhido: Camada tipográfica entre cenário e silhueta. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-foto-letras",
+  "name": "Fotografia nas letras",
+  "description": "Imagem contextual preenche a palavra-chave.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Fotografia nas letras à capa do estilo escolhido: Imagem contextual preenche a palavra-chave. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-poster",
+  "name": "Cartaz monumental",
+  "description": "Escala grande e repetição em profundidade.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Cartaz monumental à capa do estilo escolhido: Escala grande e repetição em profundidade. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-misto",
+  "name": "Sólido + contorno",
+  "description": "Uma palavra alterna preenchimento e linha.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Sólido + contorno à capa do estilo escolhido: Uma palavra alterna preenchimento e linha. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-janela",
+  "name": "Janela de cor",
+  "description": "Um trecho do cenário em cor; retrato preservado.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Janela de cor à capa do estilo escolhido: Um trecho do cenário em cor; retrato preservado. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-destaque",
+  "name": "Destaque editorial",
+  "description": "Cor concentrada na palavra-chave e ritmo de pesos.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Destaque editorial à capa do estilo escolhido: Cor concentrada na palavra-chave e ritmo de pesos. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ },
+ {
+  "id": "capa-vertical",
+  "name": "Tipografia vertical",
+  "description": "Palavra lateral, hierarquia assimétrica e respiro.",
+  "scope": "capa_apenas",
+  "status": "opcao_a_avaliar",
+  "prompt": "Aplique o efeito Tipografia vertical à capa do estilo escolhido: Palavra lateral, hierarquia assimétrica e respiro. Varie escala, peso e formato com a tipografia do universo. Palavra-chave deve complementar a manchete. Não cobrir rosto ou mãos. Camadas atrás do personagem exigem máscara limpa; fotografia nas letras deve usar cenário ou objeto, preservando a legibilidade. Uma complementar, logo transparente e espaço real na cena. Este efeito não define as internas do carrossel.",
+  "exemplo": "Marketing não termina na ferramenta.",
+  "exemplo_palavra": "CONEXÃO"
+ }
+]

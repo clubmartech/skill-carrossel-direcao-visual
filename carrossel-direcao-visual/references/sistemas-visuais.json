@@ -1,0 +1,82 @@
+[
+ {
+  "id": "estilo-E01",
+  "name": "Cinema do atrito",
+  "context": "Operação, gargalos e dependências",
+  "design": "Capa com plano aberto e pessoa sob pressão; título serifado grande em coluna esquerda, uma palavra em itálico. Nas internas, passar de um labirinto de passagens para uma saída explícita; síntese escura com três critérios, aplicação com expressão de alívio e desfecho na cor de acento.",
+  "image_direction": "Arquitetura de mesa com fita na cor de acento e portais: preocupação segurando pastas → alívio ao apontar um caminho. Plano aberto, vista ampla do objeto e retrato em três quartos.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E02",
+  "name": "Arquivo vivo",
+  "context": "CRM, contexto e documentação",
+  "design": "Capa clara com pastas, papel e clipe; serifa de hierarquia forte e destaque itálico. Síntese como ficha inclinada discreta, duas internas conectadas por um fio, retrato concentrado e fechamento claro.",
+  "image_direction": "Pastas de arquivo ligadas a um caderno por um fio na cor de acento; pessoa lendo como quem procura contexto. Vistas superior e oblíqua, luz lateral suave.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E03",
+  "name": "Óptica da decisão",
+  "context": "Métricas, diagnóstico e interpretação",
+  "design": "Misturar sans pesada com palavra-chave em serifa itálica; capa humana com dúvida. Duas internas ópticas conectadas por luz na cor de acento; síntese com números grandes e página de comparação de critérios. Fechar em marfim.",
+  "image_direction": "Prismas, lentes e seta física ilustram interpretação; expressão cética e depois comparação atenta de cartões. Luz realista sem neon ou efeitos espalhafatosos.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E04",
+  "name": "Oficina do trabalho",
+  "context": "IA, execução e retrabalho",
+  "design": "Capa escura de natureza-morta, título sans grande com quebra expressiva em itálico. Internas claras conectadas pela passagem de papel; síntese tracejada, retrato com humor discreto, exemplo de revisão e fecho preto.",
+  "image_direction": "Rolo de papel e folhas amassadas como metáfora de retrabalho; pessoa revendo uma saída com meio sorriso de reconhecimento. Macro do mecanismo e plano médio de trabalho.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E05",
+  "name": "Espaço de escolha",
+  "context": "Liderança, foco e prioridade",
+  "design": "Título serifado em que a palavra central ganha escala. Capa humana aberta, duas internas de corredor com portas, síntese clara com faixas na cor de acento e aplicação concentrada. Encerramento com sans de impacto.",
+  "image_direction": "Portas que competem por atenção; postura firme diante de um caminho, depois concentração ao posicionar um marcador. Pessoa com espaço real para a tipografia, sem texto sobre o braço.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E06",
+  "name": "Central de acordos",
+  "context": "Reuniões, comunicação e alinhamento",
+  "design": "Capa clara com telefone e título sans pesada com serifa itálica. Pausa escura com mensagens em balões; internas conectadas por fio de telefone; retrato com sobrancelha levantada e pergunta final. Balões pertencem à página de conteúdo, não à sombra da foto.",
+  "image_direction": "Telefone retrô na cor de acento, caderno e lápis; estranhamento bem-humorado ao conferir o combinado. Close do objeto, plano de mesa e retrato natural.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E07",
+  "name": "Campo de autonomia",
+  "context": "Delegação e decisão",
+  "design": "Capa fotográfica com gesto de entregar uma chave, título serifado à esquerda. Internas claras com maquete de espaços e limites; síntese de três responsabilidades e exemplo de decidir/consultar/escalar. Fecho na cor de acento.",
+  "image_direction": "Chave e portão em pequena maquete; expressão encorajadora, palma aberta e gesto de oferecer autonomia. Alternar plano aberto e retrato em três quartos, preservando todas as mãos.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E08",
+  "name": "Estrutura para crescer",
+  "context": "Escala, Martech e capacidade",
+  "design": "Capa escura de torre modular com título em sans pesada e itálico. Internas conectadas de arquitetura em construção; síntese clara com molduras e deslocamento discreto na cor de acento. Retrato satisfeito reforçando a estrutura e conclusão escura.",
+  "image_direction": "Torre de módulos marfim e conectores na cor de acento; satisfação ao instalar um reforço. Reserve texto acima e à esquerda da mão e da peça, sem bloquear o ponto de contato.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E09",
+  "name": "Ponto de vista",
+  "context": "Conteúdo, repertório e recorte",
+  "design": "Capa humana com câmera, sans pesada e palavra em serifa em grande escala. Internas claras de lentes e aberturas; síntese com contraste de pesos, aplicação comparando enquadramentos e fecho claro.",
+  "image_direction": "Câmera, molduras e lentes como metáfora de recorte. Curiosidade e descoberta ao comparar duas imagens; área superior esquerda livre, sem texto sobre a moldura.",
+  "status": "exemplo_de_estilo"
+ },
+ {
+  "id": "estilo-E10",
+  "name": "Biblioteca de continuidade",
+  "context": "Conhecimento, processos e aprendizagem",
+  "design": "Capa clara com livro e itálico editorial; síntese como índice lateral, duas internas escuras ligadas por marcador na cor de acento, retrato feliz lendo e aplicação como ficha de documentação. Fecho preto.",
+  "image_direction": "Livros, marcador de tecido e pequena escada ilustram acesso ao conhecimento. Alegria tranquila ao virar uma página, luz quente moderada e ambiente escuro com detalhe na cor de acento.",
+  "status": "exemplo_de_estilo"
+ }
+]

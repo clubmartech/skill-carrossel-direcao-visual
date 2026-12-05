@@ -1,0 +1,6 @@
+interface:
+  display_name: "Carrosséis · direção visual"
+  short_description: "Cenas, expressões, tipografia e elementos contextuais."
+  default_prompt: "Use $carrossel-direcao-visual para criar cenas e componentes que transmitam a mensagem do carrossel."
+policy:
+  allow_implicit_invocation: true
